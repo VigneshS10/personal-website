@@ -1,146 +1,150 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Peer-reviewed publications, workshop papers, doctoral consortium work, and preprints by Vignesh Subramanian.">
+    <meta name="author" content="Vignesh Subramanian">
+    <meta name="theme-color" content="#f6f8fc">
+    <meta property="og:title" content="Publications | Vignesh Subramanian">
+    <meta property="og:description" content="Research publications in reinforcement learning, LLM-based agents, and generalization.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
     <title>Publications | Vignesh Subramanian</title>
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
     <script>
+        document.documentElement.classList.add("js");
         (function () {
-            var savedTheme = null;
-
-            try {
-                savedTheme = localStorage.getItem('theme');
-            } catch (error) {
-                savedTheme = null;
-            }
-
-            document.documentElement.setAttribute('data-theme', savedTheme || 'light');
+            var theme = null;
+            try { theme = localStorage.getItem("theme"); } catch (error) {}
+            if (!theme && window.matchMedia("(prefers-color-scheme: dark)").matches) theme = "dark";
+            document.documentElement.setAttribute("data-theme", theme || "light");
         })();
     </script>
-    <link href="assets/css/bootstrap.css" rel="stylesheet">
-    <link href="assets/css/timeline.css" rel="stylesheet">
-    <link href="assets/css/freelancer.css?v=12" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800&display=swap" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" rel="stylesheet" type="text/css">
-    <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
-    <link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/site.css?v=8">
 </head>
-
-<body id="page-top" class="index">
-    <nav class="academic-nav navbar-fixed-top">
-        <div class="academic-nav-inner">
-            <a class="academic-brand" href="index.html">Vignesh Subramanian</a>
-            <div class="academic-tabs">
+<body data-page="publications">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header" data-site-header data-menu-open="false">
+        <div class="site-header-inner">
+            <a class="site-brand" href="index.html" aria-label="Vignesh Subramanian, home"><span class="brand-mark" aria-hidden="true">VS</span><span>Vignesh Subramanian</span></a>
+            <nav id="primary-nav" class="site-nav-links" aria-label="Primary navigation" data-nav>
                 <a href="index.html">About</a>
-                <a href="publications.html">Publications</a>
+                <a href="publications.html" aria-current="page">Publications</a>
                 <a href="projects.html">Projects</a>
+                <a href="teaching.html">Teaching</a>
                 <a href="contact.html">Contact</a>
                 <a href="resume.html">Resume</a>
-                <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
-                    <i class="fa fa-moon-o" aria-hidden="true"></i>
-                    <span class="theme-toggle-text">Dark</span>
-                </button>
+            </nav>
+            <div class="site-controls">
+                <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" data-theme-toggle><span class="theme-icon" aria-hidden="true" data-theme-icon>☾</span><span class="theme-label" data-theme-label>Dark</span></button>
+                <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle><span class="menu-icon" aria-hidden="true"></span></button>
             </div>
         </div>
-    </nav>
+    </header>
 
-    <div class="academic-page">
-        <aside class="profile-sidebar">
-            <img class="profile-photo" src="assets/img/portrait-2.jpg" alt="Vignesh Subramanian">
-            <h1>Vignesh Subramanian</h1>
+    <div class="site-shell">
+        <aside class="profile-card" aria-label="Profile">
+            <img class="profile-photo" src="assets/img/portrait-profile.jpg" alt="Portrait of Vignesh Subramanian" width="158" height="158">
+            <p class="profile-name">Vignesh Subramanian</p>
             <p class="profile-title">Ph.D. Student<br>Graduate Research Assistant</p>
             <p class="profile-affiliation">Georgia Institute of Technology</p>
-
             <ul class="profile-links">
-                <li><i class="fa fa-map-marker" aria-hidden="true"></i> Atlanta, GA</li>
-                <li><a href="mailto:vsubramanian64@gatech.edu"><i class="fa fa-envelope" aria-hidden="true"></i> Email</a></li>
-                <li><a href="https://github.com/VigneshS10" target="_blank" rel="noopener noreferrer"><i class="fa fa-github" aria-hidden="true"></i> GitHub</a></li>
-                <li><a href="https://www.linkedin.com/in/vignesh-subramanian-3754311b7/" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn</a></li>
-                <li><a href="https://scholar.google.com/citations?user=yx5uCyQAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a></li>
-                <li><a href="resume.html"><i class="fa fa-file-text-o" aria-hidden="true"></i> Resume</a></li>
+                <li class="profile-location"><span class="profile-link-icon" aria-hidden="true"><svg><use href="assets/img/icons.svg#location"></use></svg></span>Atlanta, GA</li>
+                <li><a href="mailto:vignesh@gatech.edu"><span class="profile-link-icon" aria-hidden="true"><svg><use href="assets/img/icons.svg#email"></use></svg></span>Email</a></li>
+                <li><a href="https://github.com/VigneshS10" target="_blank" rel="noopener noreferrer"><span class="profile-link-icon" aria-hidden="true"><svg><use href="assets/img/icons.svg#github"></use></svg></span>GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/vignesh-subramanian-3754311b7/" target="_blank" rel="noopener noreferrer"><span class="profile-link-icon" aria-hidden="true"><svg><use href="assets/img/icons.svg#linkedin"></use></svg></span>LinkedIn</a></li>
+                <li><a href="https://scholar.google.com/citations?user=yx5uCyQAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"><span class="profile-link-icon" aria-hidden="true"><svg><use href="assets/img/icons.svg?v=4#scholar"></use></svg></span>Google Scholar</a></li>
+                <li><a href="resume.html"><span class="profile-link-icon" aria-hidden="true"><svg><use href="assets/img/icons.svg#resume"></use></svg></span>Resume</a></li>
             </ul>
         </aside>
 
-        <main class="academic-content">
-            <section class="academic-section publication-list" id="publications">
-                <h2>Publications</h2>
+        <main id="main-content" class="main-content">
+            <header class="page-heading">
+                <h1>Publications</h1>
+            </header>
 
-                <h3>Conference Publications</h3>
-                <div class="publication-entry">
-                    <div class="pubt">Inductive Generalization in Reinforcement Learning from Specifications</div>
-                    <div class="puba"><b>Vignesh Subramanian</b>, Rohit Kushwah, Subhajit Roy, Suguman Bansal</div>
-                    <div class="pubv">Automated Technology for Verification and Analysis, 2025</div>
-                    <div class="publ"><ul><li><a href="https://link.springer.com/chapter/10.1007/978-3-032-08707-2_13" target="_blank" rel="noopener noreferrer">Paper</a></li><li><a href="https://arxiv.org/abs/2406.03651" target="_blank" rel="noopener noreferrer">arXiv</a></li></ul></div>
+            <section class="publication-group" aria-labelledby="conference-heading">
+                <h2 id="conference-heading">Conference & journal publications <span class="group-count" aria-label="4 publications">4</span></h2>
+                <div class="publication-list">
+                    <article class="publication-card">
+                        <h3 class="publication-title">Inductive Generalization in Reinforcement Learning from Specifications</h3>
+                        <p class="publication-authors"><strong>Vignesh Subramanian</strong>, Rohit Kushwah, Subhajit Roy, Suguman Bansal</p>
+                        <p class="publication-venue">Automated Technology for Verification and Analysis, 2025</p>
+                        <ul class="publication-links"><li><a href="https://link.springer.com/chapter/10.1007/978-3-032-08707-2_13" target="_blank" rel="noopener noreferrer">Paper</a></li><li><a href="https://arxiv.org/abs/2406.03651" target="_blank" rel="noopener noreferrer">arXiv</a></li></ul>
+                    </article>
+                    <article class="publication-card">
+                        <h3 class="publication-title">Reinforcement Learning for Stochastic Max-Plus Linear Systems</h3>
+                        <p class="publication-authors"><strong>Vignesh Subramanian</strong>, Farzaneh Farhadi, Sadegh Soudjani</p>
+                        <p class="publication-venue">IEEE Conference on Decision and Control, 2023</p>
+                        <ul class="publication-links"><li><a href="https://ieeexplore.ieee.org/document/10384207" target="_blank" rel="noopener noreferrer">Paper</a></li></ul>
+                    </article>
+                    <article class="publication-card">
+                        <h3 class="publication-title">A novel facial emotion recognition model using segmentation VGG-19 architecture</h3>
+                        <p class="publication-authors"><strong>Vignesh Subramanian</strong>, M. Savithadevi, M. Sridevi, R. Sridhar</p>
+                        <p class="publication-venue">International Journal of Information Technology, 2023</p>
+                        <ul class="publication-links"><li><a href="https://link.springer.com/article/10.1007/s41870-023-01184-z" target="_blank" rel="noopener noreferrer">Paper</a></li><li><a href="https://github.com/VigneshS10/Segmentation-VGG19" target="_blank" rel="noopener noreferrer">Code</a></li></ul>
+                    </article>
+                    <article class="publication-card">
+                        <h3 class="publication-title">SIHeDA-Net for Sensor to Image Heterogeneous Domain Adaptation</h3>
+                        <p class="publication-authors">I. Lunawat*, <strong>Vignesh Subramanian*</strong>, S. P. Sharan</p>
+                        <p class="publication-venue">Medical Imaging with Deep Learning, 2022</p>
+                        <ul class="publication-links"><li><a href="https://2022.midl.io/papers/e_s_1" target="_blank" rel="noopener noreferrer">Paper</a></li><li><a href="https://github.com/VigneshS10/SIHeDA-Net" target="_blank" rel="noopener noreferrer">Code</a></li></ul>
+                    </article>
                 </div>
+            </section>
 
-                <div class="publication-entry">
-                    <div class="pubt">Reinforcement Learning for Stochastic Max-Plus Linear Systems</div>
-                    <div class="puba"><b>Vignesh Subramanian</b>, Farzaneh Farhadi, Sadegh Soudjani</div>
-                    <div class="pubv">IEEE Conference on Decision and Control 2023</div>
-                    <div class="publ"><ul><li><a href="https://ieeexplore.ieee.org/document/10384207" target="_blank" rel="noopener noreferrer">Paper</a></li></ul></div>
+            <section class="publication-group" aria-labelledby="workshop-heading">
+                <h2 id="workshop-heading">Workshop publications <span class="group-count" aria-label="2 publications">2</span></h2>
+                <div class="publication-list">
+                    <article class="publication-card">
+                        <h3 class="publication-title">Certification-Guided Evaluation of Reinforcement Learning Generalization</h3>
+                        <p class="publication-authors"><strong>Vignesh Subramanian</strong>, Djordje Zikelic, Suguman Bansal</p>
+                        <p class="publication-venue">Symposium on AI Verification, 2025 and AAAI GenPlan 2024 Workshop</p>
+                        <ul class="publication-links"><li><a href="assets/docs/genplan_25.pdf" target="_blank" rel="noopener noreferrer">Workshop version</a></li></ul>
+                    </article>
+                    <article class="publication-card">
+                        <h3 class="publication-title">Inductive Generalization in Reinforcement Learning from Specifications (Short Paper)</h3>
+                        <p class="publication-authors">Rohit Kushwah, <strong>Vignesh Subramanian</strong>, Suguman Bansal, Subhajit Roy</p>
+                        <p class="publication-venue">NeurIPS GenPlan 2023 Workshop</p>
+                        <ul class="publication-links"><li><a href="https://openreview.net/pdf?id=KulxfrmzDD" target="_blank" rel="noopener noreferrer">Workshop version</a></li></ul>
+                    </article>
                 </div>
+            </section>
 
-                <div class="publication-entry">
-                    <div class="pubt">A novel facial emotion recognition model using segmentation VGG-19 architecture</div>
-                    <div class="puba"><b>Vignesh Subramanian</b>, M Savithadevi, M Sridevi, R Sridhar</div>
-                    <div class="pubv">International Journal of Information Technology 2023</div>
-                    <div class="publ"><ul><li><a href="https://link.springer.com/article/10.1007/s41870-023-01184-z" target="_blank" rel="noopener noreferrer">Paper</a></li><li><a href="https://github.com/VigneshS10/Segmentation-VGG19" target="_blank" rel="noopener noreferrer">Code</a></li></ul></div>
+            <section class="publication-group" aria-labelledby="consortium-heading">
+                <h2 id="consortium-heading">Doctoral consortium <span class="group-count" aria-label="1 publication">1</span></h2>
+                <div class="publication-list">
+                    <article class="publication-card">
+                        <h3 class="publication-title">Generalization in Reinforcement Learning from Logical Specifications</h3>
+                        <p class="publication-authors"><strong>Vignesh Subramanian</strong></p>
+                        <p class="publication-venue">Doctoral Consortium of KR 2026</p>
+                        <ul class="publication-links"><li><a href="https://ceur-ws.org/Vol-4218/paper6.pdf" target="_blank" rel="noopener noreferrer">Paper</a></li></ul>
+                    </article>
                 </div>
+            </section>
 
-                <div class="publication-entry">
-                    <div class="pubt">SIHeDA-Net: Sensor to Image Heterogeneous Domain Adaptation Network</div>
-                    <div class="puba">I Lunawat*, <b>Vignesh Subramanian*</b>, SP Sharan</div>
-                    <div class="pubv">Medical Imaging with Deep Learning 2023</div>
-                    <div class="publ"><ul><li><a href="https://2022.midl.io/papers/e_s_1" target="_blank" rel="noopener noreferrer">Paper</a></li><li><a href="https://github.com/VigneshS10/SIHeDA-Net" target="_blank" rel="noopener noreferrer">Code</a></li></ul></div>
+            <section class="publication-group" aria-labelledby="preprints-heading">
+                <h2 id="preprints-heading">Preprints <span class="group-count" aria-label="2 publications">2</span></h2>
+                <div class="publication-list">
+                    <article class="publication-card">
+                        <h3 class="publication-title">Decoupled Behavioral Cloning for Scalable Inductive Generalization in RL from Specifications</h3>
+                        <p class="publication-authors"><strong>Vignesh Subramanian</strong>, Subhajit Roy, Suguman Bansal</p>
+                        <p class="publication-venue">Preprint, 2026</p>
+                        <ul class="publication-links"><li><a href="https://arxiv.org/abs/2606.00838" target="_blank" rel="noopener noreferrer">arXiv</a></li></ul>
+                    </article>
+                    <article class="publication-card">
+                        <h3 class="publication-title">Certificate-Guided Evaluation of Reinforcement Learning Generalization</h3>
+                        <p class="publication-authors"><strong>Vignesh Subramanian</strong>, Djordje Zikelic, Suguman Bansal</p>
+                        <p class="publication-venue">Preprint, 2026</p>
+                        <ul class="publication-links"><li><a href="https://arxiv.org/abs/2606.00840" target="_blank" rel="noopener noreferrer">arXiv</a></li></ul>
+                    </article>
                 </div>
-
-                <h3>Workshop Publications</h3>
-                <div class="publication-entry">
-                    <div class="pubt">Certification-Guided Evaluation of Reinforcement Learning Generalization</div>
-                    <div class="puba"><b>Vignesh Subramanian</b>, Djordje Zikelic, Suguman Bansal</div>
-                    <div class="pubv">Symposium on AI Verification, 2025; AAAI GenPlan'24 Workshop</div>
-                    <div class="publ"><ul><li><a href="assets/docs/genplan_25.pdf" target="_blank" rel="noopener noreferrer">Workshop Version</a></li></ul></div>
-                </div>
-
-                <div class="publication-entry">
-                    <div class="pubt">Inductive Generalization in Reinforcement Learning from Specifications (Short Paper)</div>
-                    <div class="puba">Rohit Kushwah, <b>Vignesh Subramanian</b>, Suguman Bansal, Subhajit Roy</div>
-                    <div class="pubv">NeurIPS GenPlan'23 Workshop</div>
-                    <div class="publ"><ul><li><a href="https://openreview.net/pdf?id=KulxfrmzDD" target="_blank" rel="noopener noreferrer">Workshop Version</a></li></ul></div>
-                </div>
-
-                <h3>Doctoral Consortium</h3>
-                <div class="publication-entry">
-                    <div class="pubt">Generalization in Reinforcement Learning from Logical Specifications</div>
-                    <div class="puba"><b>Vignesh Subramanian</b></div>
-                    <div class="pubv">Doctoral Consortium of KR 2026 [to appear]</div>
-                </div>
-
-                <h3>Preprints / Under Submission</h3>
-                <div class="publication-entry">
-                    <div class="pubt">Decoupled Behavioral Cloning for Scalable Inductive Generalization in RL from Specifications</div>
-                    <div class="puba"><b>Vignesh Subramanian</b>, Subhajit Roy, Suguman Bansal</div>
-                    <div class="pubv">NeurIPS, 2026 (Under Submission)</div>
-                    <div class="publ"><ul><li><a href="https://arxiv.org/abs/2606.00838" target="_blank" rel="noopener noreferrer">arXiv</a></li></ul></div>
-                </div>
-
-                <div class="publication-entry">
-                    <div class="pubt">Certificate-Guided Evaluation of Reinforcement Learning Generalization</div>
-                    <div class="puba"><b>Vignesh Subramanian</b>, Djordje Zikelic, Suguman Bansal</div>
-                    <div class="pubv">NeurIPS, Evaluation and Datasets Track, 2026 (Under Submission)</div>
-                    <div class="publ"><ul><li><a href="https://arxiv.org/abs/2606.00840" target="_blank" rel="noopener noreferrer">arXiv</a></li></ul></div>
-                </div>
-
             </section>
         </main>
     </div>
 
-    <script src="assets/js/jquery.js"></script>
-    <script src="assets/js/bootstrap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.3/jquery.easing.min.js"></script>
-    <script src="assets/js/freelancer.js?v=4"></script>
+    <footer class="site-footer"><div class="site-footer-inner"><span>© <span data-year>2026</span> Vignesh Subramanian</span><span>Reinforcement learning, LLM agents, and generalization.</span></div></footer>
+    <script src="assets/js/site.js?v=2"></script>
 </body>
-
 </html>

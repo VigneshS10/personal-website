@@ -1,179 +1,150 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="">
-    <meta name="author" content="">
-
-    <title>Vignesh Subramanian: Personal Website</title>
+    <meta name="description" content="Vignesh Subramanian is a Georgia Tech Ph.D. researcher working on reinforcement learning, LLM-based agents, planning, and generalization.">
+    <meta name="author" content="Vignesh Subramanian">
+    <meta name="theme-color" content="#f6f8fc">
+    <meta property="og:title" content="Vignesh Subramanian | Reinforcement Learning & LLM Agents">
+    <meta property="og:description" content="Research in reinforcement learning, LLM-based agents, planning, and generalization across tasks.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <title>Vignesh Subramanian | Reinforcement Learning & LLM Agents</title>
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
     <script>
+        document.documentElement.classList.add("js");
         (function () {
-            var savedTheme = null;
-
-            try {
-                savedTheme = localStorage.getItem('theme');
-            } catch (error) {
-                savedTheme = null;
-            }
-
-            document.documentElement.setAttribute('data-theme', savedTheme || 'light');
+            var theme = null;
+            try { theme = localStorage.getItem("theme"); } catch (error) {}
+            if (!theme && window.matchMedia("(prefers-color-scheme: dark)").matches) theme = "dark";
+            document.documentElement.setAttribute("data-theme", theme || "light");
         })();
     </script>
-
-
-    <!-- Bootstrap Core CSS - Uses Bootswatch Flatly Theme: http://bootswatch.com/flatly/ -->
-    <link href="assets/css/bootstrap.css" rel="stylesheet">
-
-    <!-- Custom CSS -->
-    <link href="assets/css/timeline.css" rel="stylesheet">
-    <link href="assets/css/freelancer.css?v=12" rel="stylesheet">
-    <!-- Custom Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800&display=swap" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" rel="stylesheet"
-        type="text/css">
-    <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
-    <link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&display=swap" rel="stylesheet">
-    <script src="assets/js/modernizr.js"></script>
-   
-
+    <link rel="stylesheet" href="assets/css/site.css?v=8">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Vignesh Subramanian",
+            "jobTitle": "Ph.D. Student and Graduate Research Assistant",
+            "affiliation": {
+                "@type": "CollegeOrUniversity",
+                "name": "Georgia Institute of Technology"
+            },
+            "sameAs": [
+                "https://github.com/VigneshS10",
+                "https://www.linkedin.com/in/vignesh-subramanian-3754311b7/",
+                "https://scholar.google.com/citations?user=yx5uCyQAAAAJ"
+            ],
+            "email": "mailto:vignesh@gatech.edu"
+        }
+    </script>
 </head>
-
-<body id="page-top" class="index">
-
-    <!-- Navigation -->
-    <nav class="academic-nav navbar-fixed-top">
-        <div class="academic-nav-inner">
-            <a class="academic-brand page-scroll" href="#page-top">Vignesh Subramanian</a>
-            <div class="academic-tabs">
-                <a class="page-scroll" href="#about">About</a>
+<body data-page="about">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header" data-site-header data-menu-open="false">
+        <div class="site-header-inner">
+            <a class="site-brand" href="index.html" aria-label="Vignesh Subramanian, home">
+                <span class="brand-mark" aria-hidden="true">VS</span>
+                <span>Vignesh Subramanian</span>
+            </a>
+            <nav id="primary-nav" class="site-nav-links" aria-label="Primary navigation" data-nav>
+                <a href="index.html" aria-current="page">About</a>
                 <a href="publications.html">Publications</a>
                 <a href="projects.html">Projects</a>
+                <a href="teaching.html">Teaching</a>
                 <a href="contact.html">Contact</a>
                 <a href="resume.html">Resume</a>
-                <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
-                    <i class="fa fa-moon-o" aria-hidden="true"></i>
-                    <span class="theme-toggle-text">Dark</span>
+            </nav>
+            <div class="site-controls">
+                <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" data-theme-toggle>
+                    <span class="theme-icon" aria-hidden="true" data-theme-icon>☾</span>
+                    <span class="theme-label" data-theme-label>Dark</span>
+                </button>
+                <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle>
+                    <span class="menu-icon" aria-hidden="true"></span>
                 </button>
             </div>
         </div>
-    </nav>
+    </header>
 
-    <div class="academic-page">
-        <aside class="profile-sidebar">
-            <img class="profile-photo" src="assets/img/portrait-2.jpg" alt="Vignesh Subramanian">
-            <h1>Vignesh Subramanian</h1>
+    <div class="site-shell">
+        <aside class="profile-card" aria-label="Profile">
+            <img class="profile-photo" src="assets/img/portrait-profile.jpg" alt="Portrait of Vignesh Subramanian" width="158" height="158">
+            <p class="profile-name">Vignesh Subramanian</p>
             <p class="profile-title">Ph.D. Student<br>Graduate Research Assistant</p>
             <p class="profile-affiliation">Georgia Institute of Technology</p>
-
             <ul class="profile-links">
-                <li><i class="fa fa-map-marker" aria-hidden="true"></i> Atlanta, GA</li>
-                <li><a href="mailto:vsubramanian64@gatech.edu"><i class="fa fa-envelope" aria-hidden="true"></i> Email</a></li>
-                <li><a href="https://github.com/VigneshS10" target="_blank" rel="noopener noreferrer"><i class="fa fa-github" aria-hidden="true"></i> GitHub</a></li>
-                <li><a href="https://www.linkedin.com/in/vignesh-subramanian-3754311b7/" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn</a></li>
-                <li><a href="https://scholar.google.com/citations?user=yx5uCyQAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a></li>
-                <li><a href="resume.html"><i class="fa fa-file-text-o" aria-hidden="true"></i> Resume</a></li>
+                <li class="profile-location"><span class="profile-link-icon" aria-hidden="true"><svg><use href="assets/img/icons.svg#location"></use></svg></span>Atlanta, GA</li>
+                <li><a href="mailto:vignesh@gatech.edu"><span class="profile-link-icon" aria-hidden="true"><svg><use href="assets/img/icons.svg#email"></use></svg></span>Email</a></li>
+                <li><a href="https://github.com/VigneshS10" target="_blank" rel="noopener noreferrer"><span class="profile-link-icon" aria-hidden="true"><svg><use href="assets/img/icons.svg#github"></use></svg></span>GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/vignesh-subramanian-3754311b7/" target="_blank" rel="noopener noreferrer"><span class="profile-link-icon" aria-hidden="true"><svg><use href="assets/img/icons.svg#linkedin"></use></svg></span>LinkedIn</a></li>
+                <li><a href="https://scholar.google.com/citations?user=yx5uCyQAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"><span class="profile-link-icon" aria-hidden="true"><svg><use href="assets/img/icons.svg?v=4#scholar"></use></svg></span>Google Scholar</a></li>
+                <li><a href="resume.html"><span class="profile-link-icon" aria-hidden="true"><svg><use href="assets/img/icons.svg#resume"></use></svg></span>Resume</a></li>
             </ul>
         </aside>
- 
-        <main class="academic-content">
-            <section id="about" class="academic-section">
-                <div class="content-block">
-                    <h2>About me</h2>
-                    <p>
-                        I am a fourth-year Ph.D. student and Graduate Research Assistant in the School of Computer Science at the Georgia Institute of Technology, advised by <a class="person-link" href="https://suguman.github.io/" target="_blank" rel="noopener noreferrer">Dr. Suguman Bansal</a>. My research lies at the intersection of <strong>Formal Methods and Reinforcement Learning</strong>, with a focus on building learning-enabled systems that can generalize reliably, be evaluated rigorously, and satisfy formally specified behavior.
-                    </p>
-                    <p>
-                        My work aims to make reinforcement learning systems more scalable, robust, and trustworthy. I study how formal specifications, logical structure, and verification-inspired techniques can guide the training, <strong>verification, certification, and evaluation</strong> of learned policies. A central theme of my research is <strong>specification-guided generalization</strong> i.e. enabling agents to transfer learned behavior across related tasks while preserving correctness and safety-relevant properties.
-                    </p>
-                    <p>
-                        I am also interested in how <strong>large language models</strong> can support planning, decision-making, and generalization in interactive environments, especially when combined with formal reasoning and verification tools. My long-term goal is to develop AI systems that are not only capable of learning from interaction, but also able to justify, certify, and reliably adapt their behavior.
-                    </p>
-                    <p>
-                        Before joining Georgia Tech, I completed my undergraduate studies at the National Institute of Technology Tiruchirappalli and interned at Newcastle University in collaboration with the Max Planck Institute, where I worked with <a class="person-link" href="https://hycodev.com/ssoudjani" target="_blank" rel="noopener noreferrer">Dr. Sadegh Soudjani</a> on reinforcement learning methods for stochastic max-plus linear systems.
-                    </p>
-                </div>
 
-                <div class="content-block research-block">
-                    <h2>Research Interests</h2>
-                    <p>
-                        My research focuses on reliable learning-enabled systems: agents that learn, generalize across tasks, and satisfy formally specified behavior.
-                    </p>
-                    <ol class="research-list">
-                        <li>Formal methods for reinforcement learning and specification-guided generalization.</li>
-                        <li>Verification, certification, and rigorous evaluation of learned policies.</li>
-                        <li>Logical specifications, task structure, and generalization in interactive learning.</li>
-                        <li>LLM-assisted planning, decision-making, and trustworthy autonomous systems.</li>
-                    </ol>
-                </div>
+        <main id="main-content" class="main-content">
+            <section class="hero-section" aria-labelledby="hero-title">
+                <p class="eyebrow">Reinforcement Learning · LLM Agents · Generalization</p>
+                <h1 id="hero-title">Building agents that learn, reason, and generalize.</h1>
+                <p class="hero-lede">I study reinforcement learning and LLM-based agents that can learn from experience, reason over complex tasks, and generalize beyond the settings in which they were trained. My work combines reinforcement learning, language-model reasoning, and formal structure to build agents that are more capable, transferable, and reliable.</p>
             </section>
 
-            <section id="news-list" class="academic-section news-block">
-                <h2>News</h2>
-                <ul class="news-list">
-                    <li><span class="news-date">May 2026</span><span>Our papers, <span class="bold-red">Decoupled Behavioral Cloning for Scalable Inductive Generalization in RL from Specifications</span> and <span class="bold-red">Certificate-Guided Evaluation of Reinforcement Learning Generalization</span>, are now available as arXiv preprints.</span></li>
-                    <li><span class="news-date">Apr 2026</span><span><span class="bold-red">Generalization in Reinforcement Learning from Logical Specifications</span> was accepted to the <span class="bold-red">Doctoral Consortium of KR 2026</span>.</span></li>
-                    <li><span class="news-date">Apr 2026</span><span>Gave a research talk on <span class="bold-red">Decoupled Behavioral Cloning for Scalable Inductive Generalization in RL from Specifications</span> at the <span class="bold-red">PLSEFM + AI Workshop</span>, Georgia Institute of Technology.</span></li>
-                    <li><span class="news-date">Jan 2026</span><span>Gave a research talk on <span class="bold-red">Inductive Generalization in Reinforcement Learning from Specifications</span> at <span class="bold-red">Indian Institute of Technology Kanpur</span>.</span></li>
-                    <li><span class="news-date">July 2025</span><span>Our paper, <span class="bold-red">Inductive Generalization in Reinforcement Learning from Specifications</span>, was accepted at <span class="bold-red">ATVA'25</span>.</span></li>
-                    <li><span class="news-date">June 2025</span><span>Our paper, <span class="bold-red">Certification-Guided Evaluation of Reinforcement Learning Generalization</span>, was accepted at <span class="bold-red">SAIV'25</span> as a presentation-only paper.</span></li>
-                    <li><span class="news-date">Dec 2024</span><span>Our paper, <span class="bold-red">Certification-Guided Evaluation of Reinforcement Learning Generalization</span>, was accepted at the <span class="bold-red">AAAI GenPlan'24 Workshop</span>.</span></li>
-                    <li><span class="news-date">June 2024</span><span>Our paper, <span class="bold-red">Inductive Generalization in Reinforcement Learning from Specifications</span>, is now available as an arXiv preprint.</span></li>
-                    <li><span class="news-date">Apr 2024</span><span>Won <span class="bold-red">third place</span> in the Graduate Poster Symposium, Junior Student Category, for a poster on <span class="bold-red">Inductive Generalization in Reinforcement Learning from Specifications</span>.</span></li>
-                    <li><span class="news-date">Oct 2023</span><span>Our paper, <span class="bold-red">Inductive Generalization in Reinforcement Learning from Specifications</span>, was accepted at the <span class="bold-red">NeurIPS GenPlan'23 Workshop</span>.</span></li>
-                    <li><span class="news-date">Aug 2023</span><span>Joined <span class="bold-red">Georgia Tech</span> as a PhD student under <span class="bold-red">Dr. Suguman Bansal</span>.</span></li>
-                    <li><span class="news-date">May 2023</span><span>Our paper, <span class="bold-red">Reinforcement Learning for Stochastic Max-Plus Linear Systems</span>, was accepted at <span class="bold-red">CDC 2023</span>.</span></li>
-                    <li><span class="news-date">Mar 2023</span><span>Our paper, <span class="bold-red">A novel facial emotion recognition model using segmentation VGG-19 architecture</span>, was accepted at <span class="bold-red">IJIT 2023</span>.</span></li>
-                    <li><span class="news-date">May 2022</span><span>Our paper, <span class="bold-red">SIHeDA-Net: Sensor to Image Heterogeneous Domain Adaptation Network</span>, was accepted at <span class="bold-red">MIDL 2022</span>.</span></li>
-                    <li><span class="news-date">Jan 2022</span><span>Started a research internship at <span class="bold-red">Newcastle University</span> under <span class="bold-red">Dr. Sadegh Soudjani</span>, working on reinforcement learning for stochastic max-plus linear systems optimization.</span></li>
-                    <li><span class="news-date">Aug 2021</span><span>Started an internship at <span class="bold-red">Samsung Research</span>, Bangalore, working on occlusion handling for normal map estimation.</span></li>
+            <section class="section-block about-copy" aria-labelledby="about-title">
+                <h2 id="about-title">About me</h2>
+                <p>I am a fourth-year Ph.D. student and Graduate Research Assistant in the School of Computer Science at the Georgia Institute of Technology, advised by <a href="https://suguman.github.io/" target="_blank" rel="noopener noreferrer">Dr. Suguman Bansal</a>. My research focuses on <strong>reinforcement learning, LLM-based agents, and generalization</strong>, particularly on agents that must solve families of related tasks rather than a single fixed problem.</p>
+                <p>I develop learning methods that exploit task structure and formal specifications to help policies generalize to new tasks and environments. A central theme of my work is <strong>inductive generalization</strong>. This involves learning reusable policies from a limited set of training tasks while systematically transferring them to larger or unseen task families.</p>
+                <p>I am also interested in <strong>reinforcement learning for LLMs and agentic systems</strong>, including post-training, reasoning, planning, and decision-making in interactive environments. More broadly, I am interested in combining LLM reasoning, reinforcement learning, and formal methods to build agents that can adapt to new problems while remaining reliable and verifiable.</p>
+                <p>Before Georgia Tech, I studied at NIT Tiruchirappalli and worked with <a href="https://hycodev.com/ssoudjani" target="_blank" rel="noopener noreferrer">Dr. Sadegh Soudjani</a> at Newcastle University on reinforcement learning for stochastic max-plus linear systems.</p>
+            </section>
+
+            <section class="section-block" aria-labelledby="interests-title">
+                <h2 id="interests-title">Research interests</h2>
+                <ul class="interest-grid">
+                    <li><strong>Reinforcement learning generalization</strong><span>Scalable policies that transfer across related tasks and environments.</span></li>
+                    <li><strong>LLM agents and planning</strong><span>Language-model agents for reasoning, decision-making, and interactive tasks.</span></li>
+                    <li><strong>Learning from specifications</strong><span>Using task structure and logical descriptions to guide policy learning.</span></li>
+                    <li><strong>Evaluation and certification</strong><span>Understanding when learned behavior generalizes and where it fails.</span></li>
                 </ul>
+            </section>
+
+            <section class="section-block" aria-labelledby="news-title">
+                <h2 id="news-title">News</h2>
+                <ul class="news-list">
+                    <li><span class="news-date">May 2026</span><span class="news-copy">Our papers, <strong>Decoupled Behavioral Cloning for Scalable Inductive Generalization in RL from Specifications</strong> and <strong>Certificate-Guided Evaluation of Reinforcement Learning Generalization</strong>, are now available as arXiv preprints.</span></li>
+                    <li><span class="news-date">Apr 2026</span><span class="news-copy"><strong>Generalization in Reinforcement Learning from Logical Specifications</strong> was accepted to the Doctoral Consortium of KR 2026.</span></li>
+                    <li><span class="news-date">Apr 2026</span><span class="news-copy">Gave a research talk on <strong>Decoupled Behavioral Cloning</strong> at the PLSEFM + AI Workshop at Georgia Tech.</span></li>
+                    <li><span class="news-date">Jan 2026</span><span class="news-copy">Gave a research talk on <strong>Inductive Generalization in Reinforcement Learning from Specifications</strong> at IIT Kanpur.</span></li>
+                    <li><span class="news-date">Jul 2025</span><span class="news-copy"><strong>Inductive Generalization in Reinforcement Learning from Specifications</strong> was accepted at ATVA 2025.</span></li>
+                    <li><span class="news-date">Jun 2025</span><span class="news-copy"><strong>Certification-Guided Evaluation of Reinforcement Learning Generalization</strong> was accepted at SAIV 2025 as a presentation-only paper.</span></li>
+                </ul>
+                <details class="news-archive">
+                    <summary>Earlier updates (2021–2024)</summary>
+                    <ul class="news-list">
+                        <li><span class="news-date">Dec 2024</span><span class="news-copy"><strong>Certification-Guided Evaluation of Reinforcement Learning Generalization</strong> was accepted at the AAAI GenPlan 2024 Workshop.</span></li>
+                        <li><span class="news-date">Jun 2024</span><span class="news-copy"><strong>Inductive Generalization in Reinforcement Learning from Specifications</strong> became available as an arXiv preprint.</span></li>
+                        <li><span class="news-date">Apr 2024</span><span class="news-copy">Won third place in the Graduate Poster Symposium, Junior Student Category.</span></li>
+                        <li><span class="news-date">Oct 2023</span><span class="news-copy"><strong>Inductive Generalization in Reinforcement Learning from Specifications</strong> was accepted at the NeurIPS GenPlan 2023 Workshop.</span></li>
+                        <li><span class="news-date">Aug 2023</span><span class="news-copy">Joined Georgia Tech as a Ph.D. student under Dr. Suguman Bansal.</span></li>
+                        <li><span class="news-date">May 2023</span><span class="news-copy"><strong>Reinforcement Learning for Stochastic Max-Plus Linear Systems</strong> was accepted at CDC 2023.</span></li>
+                        <li><span class="news-date">Mar 2023</span><span class="news-copy"><strong>A novel facial emotion recognition model using segmentation VGG-19 architecture</strong> was accepted at IJIT 2023.</span></li>
+                        <li><span class="news-date">May 2022</span><span class="news-copy"><strong>SIHeDA-Net</strong> was accepted at MIDL 2022.</span></li>
+                        <li><span class="news-date">Jan 2022</span><span class="news-copy">Started a research internship at Newcastle University with Dr. Sadegh Soudjani.</span></li>
+                        <li><span class="news-date">Aug 2021</span><span class="news-copy">Started an internship at Samsung Research, Bangalore, working on occlusion handling for normal-map estimation.</span></li>
+                    </ul>
+                </details>
             </section>
         </main>
     </div>
-    
-    
 
-
-
-    <!-- jQuery -->
-    <script src="assets/js/jquery.js"></script>
-
-    <!-- Bootstrap Core JavaScript -->
-    <script src="assets/js/bootstrap.min.js"></script>
-
-    <!-- Plugin JavaScript -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.3/jquery.easing.min.js"></script>
-    <script src="assets/js/classie.js"></script>
-    <script src="assets/js/cbpAnimatedHeader.js"></script>
-
-    <script src="assets/js/timeline.js"></script>
-    <!-- Contact Form JavaScript -->
-    <script src="assets/js/jqBootstrapValidation.js"></script>
-
-    <!-- Custom Theme JavaScript -->
-    <script src="assets/js/freelancer.js?v=4"></script>
-    <script>
-        (function (i, s, o, g, r, a, m) {
-            i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
-                (i[r].q = i[r].q || []).push(arguments)
-            }, i[r].l = 1 * new Date(); a = s.createElement(o),
-                m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
-        })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
-
-        ga('create', 'UA-92670333-1', 'auto');
-        ga('require', 'ipMeta', {
-            serviceProvider: 'dimension1',
-            networkDomain: 'dimension2',
-            networkType: 'dimension3',
-        });
-        ga('ipMeta:loadNetworkFields');
-        ga('send', 'pageview');
-    </script>
-    <script async src="https://ipmeta.io/plugin.js"></script>
+    <footer class="site-footer">
+        <div class="site-footer-inner">
+            <span>© <span data-year>2026</span> Vignesh Subramanian</span>
+            <span>Reinforcement learning, LLM agents, and generalization.</span>
+        </div>
+    </footer>
+    <script src="assets/js/site.js?v=2"></script>
 </body>
-
 </html>

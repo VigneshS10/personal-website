@@ -1,2 +1,5 @@
+# Local source files and generated QA artifacts
+/resume.pdf
+/tmp/
 git_auto_push.bat
 testing.txt
