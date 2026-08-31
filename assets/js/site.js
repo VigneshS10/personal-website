@@ -72,7 +72,7 @@
         });
 
         window.addEventListener("resize", function () {
-            if (window.innerWidth > 800) {
+            if (window.innerWidth > 900) {
                 closeMenu();
             }
         });

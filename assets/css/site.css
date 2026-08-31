@@ -994,11 +994,6 @@ h3 {
     color: var(--heading);
 }
 
-.resume-notes .button {
-    width: 100%;
-    margin-top: 12px;
-}
-
 /* Footer */
 .site-footer {
     border-top: 1px solid var(--border);
@@ -1041,7 +1036,11 @@ h3 {
     }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 900px) {
+    .site-brand {
+        min-height: 40px;
+    }
+
     .site-header-inner {
         grid-template-columns: minmax(0, 1fr) auto;
         gap: 10px;
@@ -1056,12 +1055,23 @@ h3 {
         display: inline-flex;
     }
 
+    .theme-toggle,
+    .menu-toggle {
+        min-height: 40px;
+    }
+
     .site-nav-links {
         grid-column: 1 / -1;
         justify-content: flex-start;
         flex-wrap: wrap;
         padding-top: 10px;
         border-top: 1px solid var(--border);
+    }
+
+    .site-nav-links a {
+        display: grid;
+        min-height: 40px;
+        place-items: center;
     }
 
     .js .site-nav-links {
@@ -1083,7 +1093,7 @@ h3 {
         display: grid;
         grid-template-columns: 116px minmax(0, 1fr);
         column-gap: 22px;
-        align-items: center;
+        align-items: start;
         text-align: left;
     }
 
@@ -1096,14 +1106,22 @@ h3 {
     }
 
     .profile-links {
+        display: grid;
         grid-column: 1 / -1;
-        flex-direction: row;
-        flex-wrap: wrap;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 2px 18px;
         margin-top: 18px;
     }
 
+    .profile-links li {
+        min-width: 0;
+    }
+
+    .profile-links a,
     .profile-location {
-        padding: 6px 8px;
+        width: 100%;
+        min-height: 38px;
+        padding: 7px 0;
     }
 
     .resume-preview-shell {
@@ -1112,7 +1130,6 @@ h3 {
 
     .resume-notes {
         position: static;
-        order: -1;
     }
 }
 
@@ -1130,6 +1147,7 @@ h3 {
 
     .site-brand {
         gap: 8px;
+        min-height: 40px;
         font-size: 0.84rem;
     }
 
@@ -1144,7 +1162,12 @@ h3 {
 
     .theme-toggle {
         width: 40px;
+        height: 40px;
         padding: 0;
+    }
+
+    .menu-toggle {
+        height: 40px;
     }
 
     .site-nav-links {
@@ -1164,13 +1187,15 @@ h3 {
     }
 
     .site-shell {
+        gap: 28px;
         padding-top: 26px;
         padding-bottom: 62px;
     }
 
     .profile-card {
         grid-template-columns: 88px minmax(0, 1fr);
-        gap: 14px;
+        column-gap: 14px;
+        row-gap: 0;
         padding: 0 0 20px;
         border-bottom: 1px solid var(--border);
         border-radius: 0;
@@ -1179,7 +1204,7 @@ h3 {
     .profile-photo {
         width: 88px;
         height: 88px;
-        border-width: 3px;
+        border-width: 1px;
         border-radius: 4px;
     }
 
@@ -1194,11 +1219,13 @@ h3 {
     }
 
     .profile-links {
-        gap: 4px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2px 14px;
+        margin-top: 16px;
         padding-top: 12px;
     }
 
-    .profile-links a,
     .profile-links li {
         font-size: 0.76rem;
     }
@@ -1227,6 +1254,29 @@ h3 {
         grid-template-columns: 1fr;
     }
 
+    .publication-group > h2 {
+        align-items: flex-start;
+        justify-content: space-between;
+    }
+
+    .group-count {
+        flex: 0 0 auto;
+        margin-top: 1px;
+    }
+
+    .publication-links a {
+        min-height: 36px;
+        padding: 6px 11px;
+    }
+
+    .contact-card {
+        padding: 18px;
+    }
+
+    .contact-card a {
+        overflow-wrap: anywhere;
+    }
+
     .teaching-item {
         grid-template-columns: 1fr;
         gap: 5px;
@@ -1247,17 +1297,28 @@ h3 {
 
     .resume-preview-frame {
         height: 72vh;
-        min-height: 560px;
+        min-height: 520px;
     }
 
     .site-footer-inner {
         display: block;
+        min-height: 0;
         text-align: center;
     }
 
     .site-footer-inner > span {
         display: block;
-        margin-top: 4px;
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 300px) {
+    .site-brand > span:last-child {
+        display: none;
+    }
+
+    .profile-links {
+        grid-template-columns: 1fr;
     }
 }
 
